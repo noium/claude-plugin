@@ -101,4 +101,4 @@ Expected: four skills and the `noium` MCP server listed. Then `claude plugin uni
 
 - [ ] **Step 4: Commit, push, open the PR**
 
-PR lists related places found (rule 1): the server's setup page and README (`server/src/setup.ts`, `server/src/copy.ts` in `noium/noium-mcp-server`) still describe only the manual connector — a follow-up there.
+PR lists related places found: the server's setup page and README (`server/src/setup.ts`, `server/src/copy.ts` in `noium/noium-mcp-server`) still describe only the manual connector — a follow-up there.
