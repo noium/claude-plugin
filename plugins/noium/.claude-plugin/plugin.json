@@ -1,6 +1,6 @@
 {
   "name": "noium",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Connect Claude to Noium: ask about your clients, their messages, missing documents, invoices and payables, and run ready-made routines.",
   "author": {
     "name": "Noium"
@@ -9,6 +9,9 @@
   "repository": "https://github.com/noium/claude-plugin",
   "license": "MIT",
   "privacyPolicyUrl": "https://noium.com/privacy-policy",
+  "termsOfServiceUrl": "https://noium.com/terms-conditions",
+  "documentationUrl": "https://mcp.noium.com/#setup",
+  "supportUrl": "mailto:support@noium.com",
   "keywords": [
     "noium",
     "accounting",
