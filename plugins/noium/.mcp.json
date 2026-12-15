@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "noium": {
+      "type": "http",
+      "url": "https://mcp.noium.com/mcp"
+    }
+  }
+}
