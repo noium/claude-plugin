@@ -37,6 +37,11 @@ works too.
 One connection works with one organization at a time. To switch, disconnect
 Noium and connect it again, choosing the other organization.
 
+**Connected Noium by hand before?** If you added Noium as a custom connector
+(and a "Noium" project with pasted instructions), remove that custom connector
+after installing the plugin, so Claude does not see Noium twice. The project
+instructions are no longer needed.
+
 ### Safety and privacy
 
 - Nothing is sent or created without your clear yes. Before every message,
@@ -46,12 +51,12 @@ Noium and connect it again, choosing the other organization.
 
 ## Lietuviškai
 
-Prijunkite Claude prie Noium – apskaitos automatizavimo programos apskaitos
-įmonėms. Savais žodžiais klauskite apie savo klientus, jų žinutes, trūkstamus
+Prijunkite Claude prie Noium – apskaitos automatizavimo programos buhalterinės
+apskaitos įmonėms. Savais žodžiais klauskite apie savo klientus, jų žinutes, trūkstamus
 dokumentus, sąskaitas faktūras, dokumentus ir mokėjimus. Claude atsako pagal jūsų
 Noium duomenis ir mato tik tai, ką gali matyti jūsų Noium paskyra.
 
-### Ką ji prideda
+### Ką jis prideda
 
 - **Noium jungtį** (`https://mcp.noium.com/mcp`) su įprastu Noium prisijungimu.
 - **Paruoštas užduotis:**
@@ -61,7 +66,7 @@ Noium duomenis ir mato tik tai, ką gali matyti jūsų Noium paskyra.
     klientai dar nepateikė, su pasiūlymu išsiųsti priminimus.
   - **Kliento apžvalga** – `/noium:client-overview <klientas>`: vieno kliento
     žinutės, sąskaitos, dokumentai, trūkstami dokumentai ir mokėjimai viename puslapyje.
-- **Nurodymus**, kad Claude vadintų klientus vardais, o ne kodais, atsakytų jūsų
+- **Nurodymus**, kad Claude vadintų klientus pavadinimais, o ne kodais, atsakytų jūsų
   kalba ir niekada nieko nesiųstų be jūsų sutikimo.
 
 Komandų žinoti nebūtina: paklausus „Ar šįryt yra kas naujo iš klientų?“ irgi veiks.
@@ -71,7 +76,7 @@ Komandų žinoti nebūtina: paklausus „Ar šįryt yra kas naujo iš klientų?�
 1. Įdiekite papildinį. Claude Code:
    `/plugin install noium --marketplace noium/claude-plugin`
    Claude darbalaukio programai žr. [saugyklos README](../../README.md).
-2. Pirmą kartą Claude kreipiantis į Noium atsidarys Noium prisijungimo langas.
+2. Kai Claude pirmą kartą kreipsis į Noium, atsidarys Noium prisijungimo langas.
    Prisijunkite kaip visada. Jei priklausote daugiau nei vienai organizacijai,
    pasirinkite tą, su kuria dirbsite.
 3. Paklauskite to, ką galite patikrinti: „Kokius klientus turiu Noium sistemoje?“
@@ -79,9 +84,14 @@ Komandų žinoti nebūtina: paklausus „Ar šįryt yra kas naujo iš klientų?�
 Viena jungtis veikia su viena organizacija vienu metu. Norėdami pakeisti,
 atjunkite Noium ir prijunkite iš naujo, pasirinkę kitą organizaciją.
 
+**Anksčiau prijungėte Noium rankiniu būdu?** Jei pridėjote Noium kaip individualią
+jungtį (custom connector) ir „Noium“ projektą su įklijuotais nurodymais, įdiegę
+papildinį tą jungtį pašalinkite, kad Claude nematytų Noium du kartus. Projekto
+nurodymų nebereikia.
+
 ### Saugumas ir privatumas
 
-- Niekas nesiunčiama ir nesukuriama be jūsų aiškaus „taip“. Prieš kiekvieną
+- Be jūsų aiškaus „taip“ nieko nesiunčiama ir nesukuriama. Prieš kiekvieną
   žinutę, sąskaitą ar priminimą Claude parodo, kas tiksliai įvyks ir kam tai bus išsiųsta.
 - Pats papildinys nesaugo jokių duomenų ir slaptažodžių. Jis tik sujungia Claude
   su Noium serveriu, o ką galite matyti, lemia įprastos Noium prieigos taisyklės.

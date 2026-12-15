@@ -7,6 +7,12 @@
   },
   "homepage": "https://mcp.noium.com",
   "repository": "https://github.com/noium/claude-plugin",
-  "license": "MIT",
-  "keywords": ["noium", "accounting", "bookkeeping", "clients", "invoices", "documents"]
+  "keywords": [
+    "noium",
+    "accounting",
+    "bookkeeping",
+    "clients",
+    "invoices",
+    "documents"
+  ]
 }

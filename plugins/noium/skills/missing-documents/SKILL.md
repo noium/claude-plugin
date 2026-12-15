@@ -41,3 +41,9 @@ Offer to remind the clients that owe documents. For each client the user picks:
    `send_conversation_message`; otherwise start one with `create_conversation`.
 3. Each send shows the server's preview and waits for the user's yes. Never send
    several reminders on one yes unless the user saw every preview.
+
+## Language
+
+Reply in the language the user writes in. When they typed only the command,
+use the language of their earlier messages in this chat; with none, the
+language most of the client messages are in; otherwise English.
